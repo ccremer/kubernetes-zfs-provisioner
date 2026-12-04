@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.24
+FROM docker.io/library/alpine:3.25
 
 ENTRYPOINT ["kubernetes-zfs-provisioner"]
 
